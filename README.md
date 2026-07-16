@@ -25,10 +25,10 @@ The project currently supports creating and listing beverages and ingredients th
 
 ## Milestones
 
-[x] Create beverage and ingredient models
-[x] Expose create/list endpoints for beverages and ingredients
-[x] Create a web UI to access API data
-[x] Wire in local H2 persistence
-[ ] Associate ingredients with beverages
-[ ] Calculate nutritional values from ingredient data
-[ ] Migrate persistence from H2 to MySQL
+- [x] Create beverage and ingredient models
+- [x] Expose create/list endpoints for beverages and ingredients
+- [x] Create a web UI to access API data
+- [x] Wire in local H2 persistence
+- [ ] Associate ingredients with beverages
+- [ ] Calculate nutritional values from ingredient data
+- [ ] Migrate persistence from H2 to MySQL
