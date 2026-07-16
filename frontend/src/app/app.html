@@ -1,0 +1,138 @@
+<main class="app-shell">
+  <section class="topbar">
+    <div>
+      <p class="eyebrow">ModernWellness</p>
+      <h1>Menu Console</h1>
+    </div>
+    <button type="button" class="icon-button" (click)="activeSection() === 'beverages' ? loadBeverages() : loadIngredients()" aria-label="Refresh current section" title="Refresh current section">
+      Refresh
+    </button>
+  </section>
+
+  <nav class="section-tabs" aria-label="Menu console sections">
+    <button type="button" [class.active]="activeSection() === 'beverages'" (click)="showSection('beverages')">Beverages</button>
+    <button type="button" [class.active]="activeSection() === 'ingredients'" (click)="showSection('ingredients')">Ingredients</button>
+  </nav>
+
+  @if (activeSection() === 'beverages') {
+  <section class="workspace">
+    <form class="panel form-panel" [formGroup]="beverageForm" (ngSubmit)="createBeverage()">
+      <div class="panel-heading">
+        <h2>New Beverage</h2>
+        <p>Add a beverage through the Spring Boot API.</p>
+      </div>
+
+      <label>
+        <span>Name</span>
+        <input type="text" formControlName="name" placeholder="Latte" autocomplete="off" />
+      </label>
+
+      <label>
+        <span>Base price</span>
+        <input type="number" formControlName="basePriceCents" min="0" step="1" />
+      </label>
+
+      <button type="submit" [disabled]="beverageForm.invalid || isSaving()">
+        {{ isSaving() ? 'Saving...' : 'Create beverage' }}
+      </button>
+    </form>
+
+    <section class="panel list-panel">
+      <div class="panel-heading">
+        <h2>Beverages</h2>
+        <p>{{ beverages().length }} stored item{{ beverages().length === 1 ? '' : 's' }}</p>
+      </div>
+
+      @if (errorMessage()) {
+        <p class="notice error">{{ errorMessage() }}</p>
+      }
+
+      @if (successMessage()) {
+        <p class="notice success">{{ successMessage() }}</p>
+      }
+
+      @if (isLoading()) {
+        <p class="empty-state">Loading beverages...</p>
+      } @else if (beverages().length === 0) {
+        <p class="empty-state">No beverages have been created yet.</p>
+      } @else {
+        <div class="beverage-list">
+          @for (beverage of beverages(); track beverage.id) {
+            <article class="beverage-row">
+              <div>
+                <h3>{{ beverage.name }}</h3>
+                <p>ID {{ beverage.id ?? 'pending' }}</p>
+              </div>
+              <strong>{{ beverage.price / 100 | currency:'USD':'symbol':'1.2-2' }}</strong>
+            </article>
+          }
+        </div>
+      }
+    </section>
+  </section>
+  } @else {
+  <section class="workspace">
+    <form class="panel form-panel" [formGroup]="ingredientForm" (ngSubmit)="createIngredient()">
+      <div class="panel-heading">
+        <h2>New Ingredient</h2>
+        <p>Add an ingredient through the Spring Boot API.</p>
+      </div>
+
+      <label>
+        <span>Name</span>
+        <input type="text" formControlName="name" placeholder="Oat milk" autocomplete="off" />
+      </label>
+
+      <label>
+        <span>Calories</span>
+        <input type="number" formControlName="cals" min="0" max="100" step="1" />
+      </label>
+
+      <label>
+        <span>Grams</span>
+        <input type="number" formControlName="grams" min="0" max="500" step="1" />
+      </label>
+
+      <button type="submit" [disabled]="ingredientForm.invalid || isSaving()">
+        {{ isSaving() ? 'Saving...' : 'Create ingredient' }}
+      </button>
+    </form>
+
+    <section class="panel list-panel">
+      <div class="panel-heading">
+        <h2>Ingredients</h2>
+        <p>{{ ingredients().length }} stored item{{ ingredients().length === 1 ? '' : 's' }}</p>
+      </div>
+
+      @if (errorMessage()) {
+        <p class="notice error">{{ errorMessage() }}</p>
+      }
+
+      @if (successMessage()) {
+        <p class="notice success">{{ successMessage() }}</p>
+      }
+
+      @if (isLoading()) {
+        <p class="empty-state">Loading ingredients...</p>
+      } @else if (ingredients().length === 0) {
+        <p class="empty-state">No ingredients have been created yet.</p>
+      } @else {
+        <div class="beverage-list">
+          @for (ingredient of ingredients(); track ingredient.id) {
+            <article class="beverage-row">
+              <div>
+                <h3>{{ ingredient.name }}</h3>
+                <p>ID {{ ingredient.id ?? 'pending' }}</p>
+              </div>
+              <div class="nutrition">
+                <strong>{{ ingredient.calories }} cal</strong>
+                <span>{{ ingredient.grams }}g</span>
+              </div>
+            </article>
+          }
+        </div>
+      }
+    </section>
+  </section>
+  }
+</main>

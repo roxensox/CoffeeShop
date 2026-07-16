@@ -3,11 +3,23 @@ package com.modernwellness.ingredient;
 import java.util.ArrayList;
 import java.util.List;
 
+import jakarta.persistence.ElementCollection;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+
+@Entity
 public class Ingredient {
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Long id;
+
 	private String name;
 	private int calories;
 	private int grams;
+
+	@ElementCollection
 	private List<String> allergens;
 
 	public Long getId() {
@@ -57,11 +69,18 @@ public class Ingredient {
 		return this.allergens;
 	}
 
+	// Constructors
 	public Ingredient() {
-		this.id = -1L;
 		this.name = "";
 		this.calories = 0;
 		this.grams = 1;
+		this.allergens = new ArrayList<>();
+	}
+
+	public Ingredient(String name, int calories, int grams) {
+		this.name = name;
+		this.calories = calories;
+		this.grams = grams;
 		this.allergens = new ArrayList<>();
 	}
 }
