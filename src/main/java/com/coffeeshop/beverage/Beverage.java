@@ -1,4 +1,4 @@
-package com.modernwellness.beverage;
+package com.coffeeshop.beverage;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
@@ -8,7 +8,7 @@ import jakarta.persistence.ManyToMany;
 import java.util.List;
 import java.util.ArrayList;
 
-import com.modernwellness.ingredient.Ingredient;
+import com.coffeeshop.ingredient.Ingredient;
 
 @Entity
 public class Beverage {

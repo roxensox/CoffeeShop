@@ -1,4 +1,4 @@
-package com.modernwellness.ingredient;
+package com.coffeeshop.ingredient;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

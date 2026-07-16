@@ -1,4 +1,4 @@
-package com.modernwellness.beverage.dto;
+package com.coffeeshop.beverage.dto;
 
 public record CreateBeverageRequest(String name, int basePriceCents) {
 	public String cleanName() {

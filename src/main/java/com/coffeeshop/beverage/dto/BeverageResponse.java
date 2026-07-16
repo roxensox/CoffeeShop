@@ -1,6 +1,6 @@
-package com.modernwellness.beverage.dto;
+package com.coffeeshop.beverage.dto;
 
-import com.modernwellness.beverage.Beverage;
+import com.coffeeshop.beverage.Beverage;
 
 import java.util.List;
 

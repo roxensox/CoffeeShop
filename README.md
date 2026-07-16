@@ -1,4 +1,4 @@
-# Modern Wellness Ordering System
+# CoffeeShop Menu and Ordering System
 
 This project is an in-progress menu and ordering system for nutrition-focused coffee shops with complex menu items. The back end will store ingredient and nutritional information and have admin activities exposed at authenticated endpoints, while customer-facing activities will be left unauthenticated at the root of the project. The Angular front end provides a lightweight interface for exercising the API while the main development focus stays on the Spring Boot backend.
 

@@ -8,11 +8,11 @@
 		<version>4.0.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.modernwellness</groupId>
-	<artifactId>modernwellness</artifactId>
+	<groupId>com.coffeeshop</groupId>
+	<artifactId>coffeeshop</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ModernWellness</name>
-	<description>ModernWellness REST API</description>
+	<name>CoffeeShop</name>
+	<description>CoffeeShop REST API</description>
 	<url/>
 	<licenses>
 		<license/>

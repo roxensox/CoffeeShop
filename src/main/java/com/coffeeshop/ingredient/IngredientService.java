@@ -1,6 +1,6 @@
-package com.modernwellness.ingredient;
+package com.coffeeshop.ingredient;
 
-import com.modernwellness.ingredient.dto.CreateIngredientRequest;
+import com.coffeeshop.ingredient.dto.CreateIngredientRequest;
 import org.springframework.stereotype.Service;
 import java.util.List;
 

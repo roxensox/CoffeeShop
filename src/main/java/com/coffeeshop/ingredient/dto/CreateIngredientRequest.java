@@ -1,4 +1,4 @@
-package com.modernwellness.ingredient.dto;
+package com.coffeeshop.ingredient.dto;
 
 public record CreateIngredientRequest(String name, int cals, int grams) {
 	public String cleanName() {

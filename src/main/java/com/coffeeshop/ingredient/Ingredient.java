@@ -1,4 +1,4 @@
-package com.modernwellness.ingredient;
+package com.coffeeshop.ingredient;
 
 import java.util.ArrayList;
 import java.util.List;

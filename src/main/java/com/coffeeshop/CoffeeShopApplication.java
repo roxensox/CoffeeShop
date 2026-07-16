@@ -1,13 +1,13 @@
-package com.modernwellness;
+package com.coffeeshop;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ModernWellnessApplication {
+public class CoffeeShopApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ModernWellnessApplication.class, args);
+		SpringApplication.run(CoffeeShopApplication.class, args);
 	}
 
 }

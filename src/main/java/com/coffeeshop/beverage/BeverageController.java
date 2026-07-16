@@ -1,8 +1,8 @@
-package com.modernwellness.beverage;
+package com.coffeeshop.beverage;
 
-import com.modernwellness.beverage.dto.BeverageResponse;
-import com.modernwellness.beverage.dto.CreateBeverageRequest;
-import com.modernwellness.beverage.dto.EditBeverageResponse;
+import com.coffeeshop.beverage.dto.BeverageResponse;
+import com.coffeeshop.beverage.dto.CreateBeverageRequest;
+import com.coffeeshop.beverage.dto.EditBeverageResponse;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;

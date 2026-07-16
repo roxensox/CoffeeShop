@@ -1,8 +1,8 @@
-package com.modernwellness.ingredient;
+package com.coffeeshop.ingredient;
 
-import com.modernwellness.ingredient.dto.CreateIngredientRequest;
-import com.modernwellness.ingredient.dto.CreateIngredientResponse;
-import com.modernwellness.ingredient.dto.IngredientsResponse;
+import com.coffeeshop.ingredient.dto.CreateIngredientRequest;
+import com.coffeeshop.ingredient.dto.CreateIngredientResponse;
+import com.coffeeshop.ingredient.dto.IngredientsResponse;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;

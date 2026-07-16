@@ -1,4 +1,4 @@
-package com.modernwellness.ingredient;
+package com.coffeeshop.ingredient;
 
 import org.junit.jupiter.api.Test;
 
